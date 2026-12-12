@@ -23,4 +23,4 @@
 - **Как отвечать.** Шаблон запроса определяет тон и содержание ответа.
 - **Как проверить результат.** Плагин делает до пяти попыток генерации и обрезает ответ после 300 слов.
 
-[<kbd>Исходный код плагина</kbd>](gpt.py) · [<kbd>Другие проекты для FunPay</kbd>](https://github.com/exfador#coxerhub)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ishodnyy-kod-plagina-d450.svg" alt="Исходный код плагина" align="middle">](gpt.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-proekty-funpay-8fd8.svg" alt="Проекты FunPay" align="middle">](https://github.com/exfador#coxerhub)
