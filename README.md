@@ -1,5 +1,3 @@
-![GPT для отзывов · FunPay Cardinal](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-fpc-g4f.png)
-
 # Ответы на отзывы FunPay с GPT
 
 Плагин для FunPay Cardinal берёт текст отзыва и сведения о заказе, передаёт их модели через g4f и публикует ответ от имени продавца.
